@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "foragebites",
+	"version": "${version}",
+	"name": "ForageBites",
+	"description": "Client HUD and session tracker for tree gifts / foraging TPM, plus Agatha contest stats.",
+	"authors": [
+		"wongers432"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/foragebites/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"wongers432.foragebites.ForageBites"
+		],
+		"client": [
+			"wongers432.foragebites.ForageBitesClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
